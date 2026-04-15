@@ -140,7 +140,7 @@ export default function SystemAdmin() {
               ))}
             </div>
             <p className="text-xs text-muted-foreground mt-4">
-              // TODO: connect to backend — full system configuration panel
+              
             </p>
           </div>
         </TabsContent>
